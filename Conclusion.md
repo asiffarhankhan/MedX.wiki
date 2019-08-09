@@ -1,3 +1,0 @@
-This project helps the user by providing a suitable medical and fitness reliability to achieve medical and health benefits directly through the app. We hope that this project can be most useful for the users. details easily. It is a user friendly software
-In our project titled “MEDICIAN” using the RDBMS MS ACCESS 2016 as a backend and VB.Net 2017 as front end we have tried to provide many options like Sign-up forms, College detail forms, Courses forms and Direct access form, Feedback form which are helpful to the users.
-Since the implementation of a database application by us was related to a web based application, we could know how real world constraints have to be dealt with and how, any problems that arose could be solved.
